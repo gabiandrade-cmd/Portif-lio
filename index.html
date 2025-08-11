@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriele Andrade — Portfólio Front-end & Design</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* pequenas customizações */
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-slate-100 antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 glass border-b border-slate-700">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-indigo-500 flex items-center justify-center font-bold">GA</div>
+        <div>
+          <a href="#home" class="text-lg font-semibold">Gabriele Andrade</a>
+          <div class="text-xs text-slate-300">Front-end • Design • Web</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#sobre" class="hover:text-pink-400">Sobre</a>
+        <a href="#habilidades" class="hover:text-pink-400">Habilidades</a>
+        <a href="#projetos" class="hover:text-pink-400">Projetos</a>
+        <a href="#contato" class="hover:text-pink-400">Contato</a>
+      </nav>
+      <div class="md:hidden"> <button id="menuBtn" aria-label="menu">☰</button></div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="max-w-6xl mx-auto p-6">
+    <section class="grid md:grid-cols-2 gap-8 items-center mt-8">
+      <div class="space-y-4">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Olá — eu sou <span class="text-pink-400">Gabriele</span></h1>
+        <p class="text-lg text-slate-300 max-w-xl">Especialista em design e websites com mais de <strong>5 anos</strong> de atuação como Front-end. Eu crio interfaces complexas, acessíveis e com foco em conversão e experiência de usuário.</p>
+
+        <div class="flex gap-3 mt-4">
+          <a href="#projetos" class="px-5 py-3 rounded-xl bg-pink-500 hover:bg-pink-600 shadow">Ver projetos</a>
+          <a href="mailto:andradegabidesign@gmail.com" class="px-5 py-3 rounded-xl border border-slate-700 hover:border-pink-400">Entrar em contato</a>
+        </div>
+
+        <div class="mt-6 grid grid-cols-2 gap-3 text-xs text-slate-400">
+          <div class="p-3 glass rounded-lg">
+            <div class="text-sm font-semibold">+5 anos</div>
+            <div class="text-[11px]">Experiência</div>
+          </div>
+          <div class="p-3 glass rounded-lg">
+            <div class="text-sm font-semibold">Design + Código</div>
+            <div class="text-[11px]">Figma & F
